@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <nav style="background-color: #1e7b34; padding: 10px; margin-bottom: 20px;">
+  <a href="index.html" style="color: white; margin-right: 15px; text-decoration: none;">Home</a>
+  <a href="tables.html" style="color: white; margin-right: 15px; text-decoration: none;">Timetable &amp; Lists</a>
+  <a href="register.html" style="color: white; margin-right: 15px; text-decoration: none;">Registration Form</a>
+  <a href="graphics.html" style="color: white; text-decoration: none;">Graphics &amp; Media</a>
+</nav>
+    <h1>Student Registration Form</h1>
+
+    <form action="form_result.html" method="get">
+
+        <!-- Fieldset 1: Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <!-- 1. text -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" maxlength="40" required><br><br>
+
+            <!-- 2. password -->
+            <label for="pwd">Password:</label>
+            <input type="password" id="pwd" name="password" placeholder="Create a password" maxlength="20" required><br><br>
+
+            <!-- 3. email -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required><br><br>
+
+            <!-- 4. tel -->
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="0300-1234567" pattern="[0-9]{4}-[0-9]{7}" required><br><br>
+
+            <!-- 5. date -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" max="2010-12-31" required><br><br>
+
+            <!-- 6. radio -->
+            Gender:
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label><br><br>
+
+            <!-- 7. url -->
+            <label for="portfolio">GitHub / Portfolio URL:</label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/username"><br><br>
+
+            <!-- 8. color -->
+            <label for="favcolor">Favorite Theme Color:</label>
+            <input type="color" id="favcolor" name="favcolor" value="#1e8449"><br><br>
+
+            <!-- select with pre-selected option -->
+            <label for="city">City:</label>
+            <select id="city" name="city">
+                <option value="Islamabad" selected>Islamabad</option>
+                <option value="Rawalpindi">Rawalpindi</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Fieldset 2: Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <!-- text (readonly attribute) -->
+            <label for="uni">University:</label>
+            <input type="text" id="uni" name="university" value="Air University Islamabad" readonly><br><br>
+
+            <!-- 9. number -->
+            <label for="semester">Semester:</label>
+            <input type="number" id="semester" name="semester" min="1" max="8" value="1" required><br><br>
+
+            <!-- datalist -->
+            <label for="prog">Degree Program:</label>
+            <input list="programs" id="prog" name="program" placeholder="Choose or type program" required>
+            <datalist id="programs">
+                <option value="BS Computer Science">
+                <option value="BS Software Engineering">
+                <option value="BS Cyber Security">
+                <option value="BS Artificial Intelligence">
+            </datalist><br><br>
+
+            <!-- 10. range -->
+            <label for="skill">HTML Confidence Level (1 to 10):</label>
+            <input type="range" id="skill" name="html_skill" min="1" max="10" value="7"><br><br>
+
+            <!-- 11. checkbox -->
+            Skills:<br>
+            <input type="checkbox" id="skill_html" name="skills" value="HTML" checked>
+            <label for="skill_html">HTML</label>
+            <input type="checkbox" id="skill_cpp" name="skills" value="C++">
+            <label for="skill_cpp">C++</label>
+            <input type="checkbox" id="skill_git" name="skills" value="Git">
+            <label for="skill_git">Git & GitHub</label><br><br>
+
+            <!-- 12. file -->
+            <label for="photo">Upload Student Photo:</label>
+            <input type="file" id="photo" name="student_photo" accept="image/*" required><br><br>
+
+            <!-- textarea -->
+            <label for="bio">Short Bio / Remarks:</label><br>
+            <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Write a few lines about your academic goals..." required></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Buttons: Submit, Reset, and extra button with formtarget="_blank" -->
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+        <button type="submit" formtarget="_blank">Submit in New Tab</button>
+
+    </form>
+
+    <p><a href="index.html">Back to Home Page</a></p>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Semester</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #fafafa;
+      color: #222222;
+    }
+
+    ul.nav {
+      display: flex;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: #1e7b34;
+    }
+
+    ul.nav a {
+      display: block;
+      color: white;
+      padding: 14px 22px;
+      text-decoration: none;
+    }
+
+    ul.nav a:hover {
+      background-color: #145a26;
+    }
+
+    ul.nav a.active {
+      background-color: #0d3d19;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    h1::before {
+      content: "★ ";
+      color: orange;
+    }
+
+    .required::after {
+      content: " *";
+      color: red;
+    }
+
+    .semester-intro::first-letter {
+      font-size: 2.4em;
+      font-weight: bold;
+      color: #1e7b34;
+    }
+
+    .semester-intro::first-line {
+      font-weight: bold;
+      color: #0d3d19;
+    }
+
+    ::selection {
+      background-color: #fff3a1;
+      color: #111111;
+    }
+
+    ol.roman-list {
+      list-style-type: upper-roman;
+    }
+
+    ul.arrow-list {
+      list-style-image: url("arrow.png");
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 16px;
+    }
+
+    caption {
+      font-size: 20px;
+      font-weight: bold;
+      padding: 8px;
+    }
+
+    th, td {
+      border: 1px solid #999999;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #1e7b34;
+      color: white;
+    }
+
+    td.num {
+      text-align: right;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f2f7f3;
+    }
+
+    tbody tr:hover {
+      background-color: #dceee0;
+    }
+  </style>
+</head>
+<body>
+  <ul class="nav">
+    <li><a class="active" href="#overview">Overview</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#marks">Marks</a></li>
+    <li><a href="#notes">Notes</a></li>
+  </ul>
+
+  <div class="container">
+    <h1 id="overview">My Semester</h1>
+
+    <p class="semester-intro">This semester covers Programming Fundamentals, AICT, Functional English, and Pakistan Studies with weekly lab exercises and theory classes.</p>
+
+    <p class="required">Course registration deadline</p>
+
+    <h2 id="courses">Semester Courses</h2>
+    <ol class="roman-list">
+      <li>Programming Fundamentals</li>
+      <li>AICT</li>
+      <li>Functional English</li>
+      <li>Pakistan Studies</li>
+    </ol>
+
+    <ul class="arrow-list">
+      <li>Complete weekly lab tasks and assignments</li>
+      <li>Submit Assignments and Tasks before deadline</li>
+      <li>Upload your assignments on Google Classroom</li>
+    </ul>
+
+    <h2 id="marks">Midterm Marks</h2>
+    <table>
+      <caption>My Semester Marks</caption>
+      <thead>
+        <tr>
+          <th>Course Code</th>
+          <th>Subject</th>
+          <th>Marks</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CS-301</td>
+          <td>Programming Fundamentals</td>
+          <td class="num">88</td>
+        </tr>
+        <tr>
+          <td>CS-302</td>
+          <td>AICT</td>
+          <td class="num">82</td>
+        </tr>
+        <tr>
+          <td>CS-303</td>
+          <td>Functional English</td>
+          <td class="num">79</td>
+        </tr>
+        <tr>
+          <td>CS-304</td>
+          <td>Pakistan Studies</td>
+          <td class="num">91</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

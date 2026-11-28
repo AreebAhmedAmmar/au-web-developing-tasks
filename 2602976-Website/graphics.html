@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphics and Media</title>
+</head>
+<body>
+
+    <nav style="background-color: #1e7b34; padding: 10px; margin-bottom: 20px;">
+  <a href="index.html" style="color: white; margin-right: 15px; text-decoration: none;">Home</a>
+  <a href="tables.html" style="color: white; margin-right: 15px; text-decoration: none;">Timetable &amp; Lists</a>
+  <a href="register.html" style="color: white; margin-right: 15px; text-decoration: none;">Registration Form</a>
+  <a href="graphics.html" style="color: white; text-decoration: none;">Graphics &amp; Media</a>
+</nav>
+    <h1>Graphics and Media</h1>
+
+    <!-- 1. Canvas: Simple House (rectangle, circle, lines, and text) -->
+    <h2>1. Canvas Graphic (House)</h2>
+    <canvas id="houseCanvas" width="400" height="300">
+        Your browser does not support the canvas element.
+    </canvas>
+
+    <script>
+        const c = document.getElementById("houseCanvas");
+        const ctx = c.getContext("2d");
+
+        // Border around canvas
+        ctx.strokeRect(0, 0, 400, 300);
+
+        // House base (rectangle)
+        ctx.fillStyle = "lightblue";
+        ctx.fillRect(100, 130, 200, 120);
+
+        // Door (rectangle)
+        ctx.fillStyle = "brown";
+        ctx.fillRect(180, 180, 40, 70);
+
+        // Roof (lines)
+        ctx.beginPath();
+        ctx.moveTo(90, 130);
+        ctx.lineTo(200, 50);
+        ctx.lineTo(310, 130);
+        ctx.closePath();
+        ctx.fillStyle = "darkred";
+        ctx.fill();
+
+        // Sun (circle / arc)
+        ctx.beginPath();
+        ctx.arc(340, 50, 25, 0, 2 * Math.PI);
+        ctx.fillStyle = "orange";
+        ctx.fill();
+
+        // Text label
+        ctx.font = "20px Arial";
+        ctx.fillStyle = "black";
+        ctx.fillText("My Canvas House", 120, 280);
+    </script>
+
+    <!-- 2. SVG: Same House using 4+ different shapes (rect, polygon, circle, line, text) -->
+    <h2>2. SVG Graphic (House)</h2>
+    <svg width="400" height="300">
+        <!-- Outer frame -->
+        <rect x="0" y="0" width="400" height="300" fill="none" stroke="black" stroke-width="2" />
+        <!-- House wall (rect) -->
+        <rect x="100" y="130" width="200" height="120" fill="lightgreen" stroke="black" stroke-width="2" />
+        <!-- Door (rect) -->
+        <rect x="180" y="180" width="40" height="70" fill="saddlebrown" />
+        <!-- Roof (polygon) -->
+        <polygon points="90,130 200,50 310,130" fill="crimson" stroke="black" stroke-width="2" />
+        <!-- Sun (circle) -->
+        <circle cx="340" cy="50" r="25" fill="gold" />
+        <!-- Ground (line) -->
+        <line x1="40" y1="250" x2="360" y2="250" stroke="darkgreen" stroke-width="4" />
+        <!-- Label (text) -->
+        <text x="130" y="280" font-size="20" fill="black">My SVG House</text>
+    </svg>
+
+    <!-- 3. Video and Audio -->
+    <h2>3. Video Player</h2>
+    <video width="400" height="225" controls poster="poster.png">
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>4. Audio Player</h2>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- 5. Iframe embedding one of your own pages -->
+    <h2>5. Embedded Page (iframe)</h2>
+    <iframe src="index.html" width="600" height="300" title="My Home Page"></iframe>
+
+    <p><a href="index.html">Back to Home Page</a></p>
+
+</body>
+</html>
